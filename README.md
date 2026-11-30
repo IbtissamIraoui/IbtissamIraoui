@@ -4,6 +4,18 @@
 
 ---
 
+### 🚀 Projet phare : Hayat (حياة)
+
+**Tableau de bord de santé pour astronautes en mission lointaine.** Corps 3D (combinaison spatiale + anatomie en rayons X),
+suivi du cœur, des os et muscles, du sommeil, du mental et de la vue, et un « Lien avec la Terre » qui guide l'astronaute
+pendant le délai de réponse (plus de 20 minutes depuis Mars). JavaScript, Three.js, WebGL.
+
+<a href="https://ibtissamiraoui.github.io/Hayat/"><img src="https://raw.githubusercontent.com/IbtissamIraoui/Hayat/main/docs/preview.png" alt="Aperçu de Hayat" width="720"></a>
+
+🔗 [Démo en ligne](https://ibtissamiraoui.github.io/Hayat/) · 🎬 [Visite guidée](https://ibtissamiraoui.github.io/Hayat/#demo=1&fresh=1) · 💻 [Code](https://github.com/IbtissamIraoui/Hayat)
+
+---
+
 ### 🛠️ Compétences
 
 #### 💻 Langages
@@ -62,20 +74,25 @@
 
 ### 🌟 Projets récents
 
-- 🏢 **[App de Gestion d'Entreprise](https://github.com/IbtissamIraoui)**
+- 🏢 **[SYO ERP – App de Gestion d'Entreprise](https://github.com/IbtissamIraoui/syoweb)**
   Application web développée en **Angular** (frontend) et **Spring Boot** (backend Java) pour la gestion d'entreprise : pointage, RH, congés, départements, projets et tâches, avec dashboard employé animé et statistiques.
 
-- 🔧 **[Repair Management App](https://github.com/iraouiibtissam/repair-management)**
+- 🔧 **Repair Management App**
   Application **Laravel & Vue.js** pour la gestion des réparations et interventions techniques.
 
 - 🤖 **Chatbot IA avec RAG & MCP**
   Assistant conversationnel intelligent combinant **RAG (Retrieval-Augmented Generation)** et le protocole **MCP (Model Context Protocol)** pour des réponses contextualisées à partir de sources de données externes.
 
+- 🎓 **[Chatbot ENSAJ](https://github.com/IbtissamIraoui/Chatbot-ENSA)**
+  Assistant IA **Streamlit** pour les étudiants de l'ENSAJ : recherche dans des PDF (**RAG** avec LangChain et ChromaDB), **Gemini** ou **Ollama** en local, mémoire de conversation et voix.
+
 - 🧠 **Projets Machine Learning & Deep Learning**
   Plusieurs projets explorant des modèles de classification, prédiction et réseaux de neurones (ML classique et Deep Learning).
 
 - 📱 **Applications Mobiles (Flutter, React Native, Android/Java)**
-  Applications mobiles multiplateformes développées avec **Flutter**, **React Native**, ainsi que des applications natives Android en **Java** (Android Studio).
+  Applications mobiles multiplateformes développées avec **Flutter**, **React Native**, ainsi que des applications natives Android en **Java** (Android Studio). Par exemple :
+  - ⚽ **[Yallah Nla3bo](https://github.com/IbtissamIraoui/yallah-nla3bo)** : organiser et rejoindre des matchs de foot près de chez soi (React Native / Expo, Node.js, MongoDB).
+  - 🌍 **[LinguaLearn](https://github.com/IbtissamIraoui/lingualearn)** : apprentissage des langues avec professeur IA (Ollama), quiz et traduction par la caméra (Android / Java).
 
 - 🔁 **Automatisation de workflows avec n8n**
   Mise en place de workflows automatisés (intégrations, notifications, traitement de données) via **n8n**.
@@ -86,6 +103,7 @@
 
 - 📧 [iraouiibtissam05@gmail.com](mailto:iraouiibtissam05@gmail.com)
 - 💼 [LinkedIn](https://www.linkedin.com/in/ibtissam-ira)
+- 🗂️ [Code de mon portfolio](https://github.com/IbtissamIraoui/portfolio)
 
 ---
 
