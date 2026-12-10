@@ -1,4 +1,4 @@
-# Régénère chaque jour la carte « terminal » du profil (assets/terminal.svg) et les cartes de projets (assets/repo-*.svg)
+# Régénère chaque jour la carte « terminal » du profil (assets/terminal.svg) les cartes de projets (assets/repo-*.svg) et la skyline 3D (assets/skyline.svg)
 # à partir des contributions et des statistiques publiques.
 name: Carte terminal
 
@@ -10,6 +10,7 @@ on:
     branches: [main]
     paths:
       - scripts/terminal_card.py
+      - scripts/skyline_card.py
       - .github/workflows/terminal.yml
 
 permissions:
@@ -26,7 +27,9 @@ jobs:
           python-version: "3.12"
 
       - name: Générer la carte
-        run: python scripts/terminal_card.py
+        run: |
+          python scripts/terminal_card.py
+          python scripts/skyline_card.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

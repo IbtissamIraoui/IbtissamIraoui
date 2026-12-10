@@ -58,6 +58,14 @@ pendant le délai de réponse (plus de 20 minutes depuis Mars).
 
 ---
 
+## <img src="https://api.iconify.design/lucide/building-2.svg?color=%23ff7a45" width="24" align="top" alt=""/> Mon année en 3D
+
+<p align="center">
+  <img src="./assets/skyline.svg" width="100%" alt="Contributions des 12 derniers mois : la grille se dresse en ville 3D, chaque jour devient une tour aussi haute que son nombre de contributions"/>
+</p>
+
+---
+
 ## <img src="https://api.iconify.design/lucide/layers.svg?color=%23ff7a45" width="24" align="top" alt=""/> Compétences
 
 | Domaine | Technologies |
