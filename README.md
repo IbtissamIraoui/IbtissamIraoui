@@ -1,68 +1,85 @@
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Terminal : contributions, présentation et statistiques d'Ibtissam Iraoui (mise à jour quotidienne)"/>
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal : contributions, présentation et statistiques d'Ibtissam Iraoui"/>
 </p>
 
+<h3 align="center">Je recherche un stage PFE de 6 mois à partir de février 2027</h3>
+<p align="center">Développement full stack · Data et IA · DevOps · Systèmes d'information</p>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/ibtissam-ira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:iraouiibtissam05@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://ibtissamiraoui.github.io/Hayat/"><img src="https://img.shields.io/badge/Démo_Hayat-FF7A45?style=for-the-badge&logo=githubpages&logoColor=white" alt="Démo Hayat"/></a>
+  <a href="https://ibtissam-iraoui.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF7A45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://ibtissam-iraoui.netlify.app/cv.pdf"><img src="https://img.shields.io/badge/CV_(PDF)-1B2A5C?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV en PDF"/></a>
+  <a href="https://www.linkedin.com/in/ibtissam-ira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:iraouiibtissam05@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
 </p>
 
 ---
 
 ## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23ff7a45" width="24" align="top" alt=""/> À propos
 
-<img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%23ff7a45" width="18" align="top" alt=""/> &nbsp;Étudiante ingénieure en **Ingénierie des Systèmes d'Information et de Communication** à l'ENSA El Jadida<br/>
-<img src="https://api.iconify.design/lucide/code-xml.svg?color=%23ff7a45" width="18" align="top" alt=""/> &nbsp;**Web full stack** : Angular, Spring Boot, Laravel, Vue.js, React<br/>
-<img src="https://api.iconify.design/lucide/brain-circuit.svg?color=%23ff7a45" width="18" align="top" alt=""/> &nbsp;**Intelligence artificielle** : RAG, MCP, Machine Learning et Deep Learning<br/>
-<img src="https://api.iconify.design/lucide/smartphone.svg?color=%23ff7a45" width="18" align="top" alt=""/> &nbsp;**Mobile** : Flutter, React Native, Android natif<br/>
-<img src="https://api.iconify.design/lucide/network.svg?color=%23ff7a45" width="18" align="top" alt=""/> &nbsp;**Réseaux et automatisation** : administration réseau, workflows n8n
+Future ingénieure en **Ingénierie des Systèmes d'Information et de Communication** (ISIC) à l'ENSA El Jadida, diplôme en 2027.
+Je conçois des applications complètes, du back-end (Spring Boot, FastAPI) au front-end (Angular, React), et j'y intègre
+l'IA générative (agents, RAG, LLM local), l'automatisation et la sécurité.
 
 ---
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23ff7a45" width="24" align="top" alt=""/> Projet phare : Hayat (حياة)
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23ff7a45" width="24" align="top" alt=""/> Projets phares
 
-**Tableau de bord de santé pour astronautes en mission lointaine.** Corps 3D (combinaison spatiale et anatomie en rayons X),
-suivi du cœur, des os et muscles, du sommeil, du mental et de la vue, et un « Lien avec la Terre » qui guide l'astronaute
-pendant le délai de réponse (plus de 20 minutes depuis Mars).
+<table>
+  <tr>
+    <td width="45%"><a href="https://github.com/IbtissamIraoui/vericlaim-ai-deepvision"><img src="https://raw.githubusercontent.com/IbtissamIraoui/vericlaim-ai-deepvision/HEAD/docs/screenshots/vue-ensemble.jpg" alt="Vue d'ensemble de VeriClaim AI" width="100%"/></a></td>
+    <td width="55%">
+      <h3>VeriClaim AI</h3>
+      <b>Sinistres auto instruits par des agents IA</b> (vision, OCR, audio). Chaque décision cite ses preuves jusqu'à leur source, avec revue humaine. 165 tests backend et 60 tests de bout en bout.<br/><br/>
+      <i>Hackathon AXA HackShield 2026 · données synthétiques</i><br/><br/>
+      <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>OpenCV</code> <code>MongoDB</code> <code>Next.js</code><br/><br/>
+      <a href="https://github.com/IbtissamIraoui/vericlaim-ai-deepvision"><b>Voir le code</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent"><img src="https://raw.githubusercontent.com/IbtissamIraoui/feu-rouge-inteligent/HEAD/docs/captures/interface.jpg" alt="Interface du carrefour intelligent" width="100%"/></a></td>
+    <td width="55%">
+      <h3>Carrefour intelligent</h3>
+      <b>Feux d'un vrai carrefour d'El Jadida pilotés par un ESP32 et un agent DQN.</b> En simulation SUMO, l'attente moyenne baisse de 10 % par rapport au cycle fixe. Supervision Node-RED et alertes WhatsApp.<br/><br/>
+      <i>Projet IoT réalisé en équipe de 4</i><br/><br/>
+      <code>ESP32</code> <code>Python</code> <code>SUMO</code> <code>DQN</code> <code>MQTT</code> <code>n8n</code><br/><br/>
+      <a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent"><b>Voir le code</b></a> · <a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent/blob/master/demo/demo_carrefour_intelligent.mp4"><b>Vidéo de démo</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%"><a href="https://ibtissamiraoui.github.io/Hayat/"><img src="https://raw.githubusercontent.com/IbtissamIraoui/Hayat/main/docs/preview.png" alt="Aperçu de Hayat" width="100%"/></a></td>
+    <td width="55%">
+      <h3>Hayat (حياة)</h3>
+      <b>Tableau de bord de santé pour astronautes en mission lointaine.</b> Corps 3D, cinq systèmes suivis et guidage pendant le délai de réponse de la Terre (plus de 20 minutes depuis Mars).<br/><br/>
+      <i>Projet pédagogique · données fictives</i><br/><br/>
+      <code>JavaScript</code> <code>Three.js</code> <code>WebGL</code><br/><br/>
+      <a href="https://ibtissamiraoui.github.io/Hayat/"><b>Démo en ligne</b></a> · <a href="https://ibtissamiraoui.github.io/Hayat/#demo=1&fresh=1"><b>Visite guidée</b></a> · <a href="https://github.com/IbtissamIraoui/Hayat"><b>Code</b></a>
+    </td>
+  </tr>
+</table>
+
+### Autres projets
 
 <p align="center">
-  <a href="https://ibtissamiraoui.github.io/Hayat/"><img src="https://raw.githubusercontent.com/IbtissamIraoui/Hayat/main/docs/preview.png" alt="Aperçu de Hayat" width="100%"/></a>
+  <a href="https://github.com/IbtissamIraoui/syoweb"><img src="./assets/repo-syoweb.svg" width="49%" alt="SYO ERP : gestion d'entreprise avec Spring Boot et Angular"/></a>
+  <a href="https://github.com/IbtissamIraoui/Chatbot-ENSA"><img src="./assets/repo-Chatbot-ENSA.svg" width="49%" alt="Chatbot ENSA : assistant RAG pour les étudiants"/></a>
+  <a href="https://github.com/IbtissamIraoui/lingualearn"><img src="./assets/repo-lingualearn.svg" width="49%" alt="LinguaLearn : application Android d'apprentissage des langues"/></a>
+  <a href="https://github.com/IbtissamIraoui/boutique"><img src="./assets/repo-boutique.svg" width="49%" alt="Maison Atlas : boutique en ligne, projet d'équipe"/></a>
 </p>
 
-<p align="center">
-  <a href="https://ibtissamiraoui.github.io/Hayat/"><img src="https://img.shields.io/badge/Démo_en_ligne-FF7A45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Démo en ligne"/></a>
-  <a href="https://ibtissamiraoui.github.io/Hayat/#demo=1&fresh=1"><img src="https://img.shields.io/badge/Visite_guidée-1B2A5C?style=for-the-badge&logo=youtube&logoColor=white" alt="Visite guidée"/></a>
-  <a href="https://github.com/IbtissamIraoui/Hayat"><img src="https://img.shields.io/badge/Code_source-0A0F1E?style=for-the-badge&logo=github&logoColor=white" alt="Code source"/></a>
-</p>
+<p align="center"><i>SYO ERP : réalisé en stage chez SYOWEB · Maison Atlas (boutique) : projet d'équipe</i></p>
+
+<p align="center"><a href="https://ibtissam-iraoui.netlify.app"><b>Tous mes projets sur mon portfolio</b></a></p>
 
 ---
 
-## <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%23ff7a45" width="24" align="top" alt=""/> Projets sélectionnés
+## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23ff7a45" width="24" align="top" alt=""/> Expériences
 
-<p align="center">
-  <a href="https://github.com/IbtissamIraoui/syoweb"><img src="./assets/repo-syoweb.svg" width="49%" alt="SYO ERP"/></a>
-  <a href="https://github.com/IbtissamIraoui/Chatbot-ENSA"><img src="./assets/repo-Chatbot-ENSA.svg" width="49%" alt="Chatbot ENSAJ"/></a>
-  <a href="https://github.com/IbtissamIraoui/yallah-nla3bo"><img src="./assets/repo-yallah-nla3bo.svg" width="49%" alt="Yallah Nla3bo"/></a>
-  <a href="https://github.com/IbtissamIraoui/lingualearn"><img src="./assets/repo-lingualearn.svg" width="49%" alt="LinguaLearn"/></a>
-  <a href="https://github.com/IbtissamIraoui/Hayat"><img src="./assets/repo-Hayat.svg" width="49%" alt="Hayat"/></a>
-  <a href="https://github.com/IbtissamIraoui/portfolio"><img src="./assets/repo-portfolio.svg" width="49%" alt="Portfolio"/></a>
-</p>
-
-**Autres réalisations**
-
-- **Repair Management App** : gestion des réparations et des interventions techniques (Laravel, Vue.js).
-- **Chatbot IA avec RAG et MCP** : assistant qui combine la recherche documentaire (RAG) et le protocole MCP pour répondre à partir de sources externes.
-- **Machine Learning et Deep Learning** : modèles de classification, de prédiction et réseaux de neurones.
-- **Automatisation** : workflows d'intégration, de notifications et de traitement de données avec n8n.
-
----
-
-## <img src="https://api.iconify.design/lucide/building-2.svg?color=%23ff7a45" width="24" align="top" alt=""/> Mon année en 3D
-
-<p align="center">
-  <img src="./assets/skyline.svg" width="100%" alt="Contributions des 12 derniers mois : la grille se dresse en ville 3D, chaque jour devient une tour aussi haute que son nombre de contributions"/>
-</p>
+| Stage | Période | Réalisation |
+|:--|:--|:--|
+| **SYOWEB**, Marrakech | Juin – août 2026 | ERP complet : RH, congés, projets, pointage par reconnaissance faciale et GPS (Angular, Spring Boot, Docker) |
+| **Triangle Informatique**, El Jadida | Avr. – juin 2025 | Application de suivi des réparations et installations (Laravel, Vue.js) |
+| **Alliance Darna**, Casablanca | Avr. – juin 2024 | Application de gestion de parc automobile, recueil des exigences et spécifications |
+| **Cosumar**, Sidi Bennour | Juil. 2023 | Configuration des pare-feu FortiGate |
 
 ---
 
@@ -70,16 +87,28 @@ pendant le délai de réponse (plus de 20 minutes depuis Mars).
 
 | Domaine | Technologies |
 |:--|:--|
-| **Langages** | <img src="https://skillicons.dev/icons?i=java,php,js,ts,python,c" height="40" alt="Java, PHP, JavaScript, TypeScript, Python, C"/> |
-| **Web** | <img src="https://skillicons.dev/icons?i=angular,spring,laravel,vue,react,nodejs,express,bootstrap,tailwind,threejs" height="40" alt="Angular, Spring Boot, Laravel, Vue.js, React, Node.js, Express, Bootstrap, Tailwind CSS, Three.js"/> |
-| **IA et données** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" height="40" alt="TensorFlow, PyTorch"/> <img src="https://api.iconify.design/simple-icons/langchain.svg?color=%233d8f80&height=40" width="40" height="40" alt="LangChain"/> <img src="https://api.iconify.design/simple-icons/apachespark.svg?color=%23e25a1c&height=40" width="40" height="40" alt="Apache Spark"/> <img src="https://api.iconify.design/simple-icons/apachestorm.svg?color=%23225593&height=40" width="40" height="40" alt="Apache Storm"/> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,react,androidstudio" height="40" alt="Flutter, React Native, Android Studio"/> |
+| **Langages** | <img src="https://skillicons.dev/icons?i=java,python,ts,js,php,c" height="40" alt="Java, Python, TypeScript, JavaScript, PHP, C"/> |
+| **Back-end** | <img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,express,laravel" height="40" alt="Spring Boot, FastAPI, Node.js, Express, Laravel"/> |
+| **Front-end** | <img src="https://skillicons.dev/icons?i=angular,react,nextjs,vue,tailwind,threejs" height="40" alt="Angular, React, Next.js, Vue.js, Tailwind CSS, Three.js"/> |
+| **IA et données** | <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" height="40" alt="TensorFlow, PyTorch, OpenCV"/> <img src="https://api.iconify.design/simple-icons/langchain.svg?color=%233d8f80&height=40" width="40" height="40" alt="LangChain"/> <img src="https://api.iconify.design/simple-icons/apachespark.svg?color=%23e25a1c&height=40" width="40" height="40" alt="Apache Spark"/> <img src="https://api.iconify.design/simple-icons/apachestorm.svg?color=%23225593&height=40" width="40" height="40" alt="Apache Storm"/> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,react,androidstudio" height="40" alt="Flutter, React Native, Android"/> |
 | **Bases de données** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase" height="40" alt="MySQL, PostgreSQL, MongoDB, Supabase"/> <img src="https://api.iconify.design/simple-icons/neo4j.svg?color=%23018bff&height=40" width="40" height="40" alt="Neo4j"/> |
-| **Outils** | <img src="https://skillicons.dev/icons?i=git,docker,vscode,eclipse,linux" height="40" alt="Git, Docker, VS Code, Eclipse, Linux"/> <img src="https://api.iconify.design/simple-icons/n8n.svg?color=%23ea4b71&height=40" width="40" height="40" alt="n8n"/> |
+| **DevOps et outils** | <img src="https://skillicons.dev/icons?i=docker,githubactions,aws,linux,git" height="40" alt="Docker, GitHub Actions, AWS, Linux, Git"/> <img src="https://api.iconify.design/simple-icons/n8n.svg?color=%23ea4b71&height=40" width="40" height="40" alt="n8n"/> |
+
+**Certifications AWS Academy** (2026) : Cloud Foundations · Cloud Developing · Cloud Architecting · Machine Learning Foundations · Generative AI Foundations · ML for NLP
+
+**Langues** : arabe (maternelle) · français (courant) · anglais (professionnel)
+
+---
+
+## <img src="https://api.iconify.design/lucide/building-2.svg?color=%23ff7a45" width="24" align="top" alt=""/> Mon année en 3D
+
+<p align="center">
+  <img src="./assets/skyline.svg" width="100%" alt="Contributions des 12 derniers mois en ville 3D : chaque jour devient une tour aussi haute que son nombre de contributions"/>
+</p>
 
 ---
 
 <p align="center">
-  N'hésitez pas à suivre mes projets ou à collaborer avec moi.<br/>
-  <a href="https://www.linkedin.com/in/ibtissam-ira"><b>Me contacter sur LinkedIn</b></a>
+  Un sujet de PFE à proposer ? <a href="mailto:iraouiibtissam05@gmail.com"><b>Écrivez-moi</b></a> ou <a href="https://www.linkedin.com/in/ibtissam-ira"><b>contactez-moi sur LinkedIn</b></a>.
 </p>

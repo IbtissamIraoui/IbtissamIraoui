@@ -159,15 +159,16 @@ def render(days, prof):
         o.append(t(48, y0 + 34 + i * 17, line, ORANGE, 14, 700))
     o.append(t(48, y0 + 34 + len(ASTRONAUT) * 17 + 8, "Hayat · حياة", DIM, 12))
     info = [("", "ibtissam@github", GREEN), ("", "─" * 22, LINE),
-            ("Rôle", "Full Stack · IA · Réseaux", TEXT), ("École", "ENSA El Jadida (ISIC)", TEXT),
-            ("Web", "Angular · Spring · Laravel", TEXT), ("IA", "RAG · MCP · ML / DL", TEXT),
-            ("Mobile", "Flutter · React Native", TEXT), ("Projet", "Hayat, santé spatiale", TEXT),
+            ("Rôle", "Full Stack · IA · Automatisation", TEXT), ("École", "ENSA El Jadida (ISIC)", TEXT),
+            ("PFE", "6 mois, dès février 2027", GREEN),
+            ("Web", "Angular · Spring Boot · React", TEXT), ("IA", "Agents · RAG · ML / DL", TEXT),
+            ("Projets", "VeriClaim AI · Hayat", TEXT),
             ("Dépôts", f"{prof['repos']} publics · ★ {prof['stars']}", TEXT),
             ("GitHub", f"depuis {prof['since']}", TEXT)]
     for i, (k, v, col) in enumerate(info):
         yy = y0 + 34 + i * 19
         if k:
-            o.append(t(300, yy, f"{k}:", ORANGE, 14, 700))
+            o.append(t(300, yy, f"{k} :", ORANGE, 14, 700))
             o.append(t(380, yy, v, col, 14))
         else:
             o.append(t(300, yy, v, col, 14, 700))
@@ -197,7 +198,7 @@ def render(days, prof):
     o.append('<g class="s s3">')
     o.append(prompt(32, y3, "./links.sh"))
     x = 48
-    for label, col in [("in/ibtissam-ira", "#0a66c2"), ("ibtissamiraoui.github.io/Hayat", ORANGE),
+    for label, col in [("in/ibtissam-ira", "#0a66c2"), ("ibtissam-iraoui.netlify.app", ORANGE),
                        ("github.com/IbtissamIraoui", "#30363d"), ("iraouiibtissam05@gmail.com", "#d14836")]:
         wdt = len(label) * 7.5 + 26
         o.append(f'<rect x="{x}" y="{y3 + 14}" width="{wdt:.0f}" height="26" rx="13" fill="{col}"/>')
@@ -215,7 +216,7 @@ def render(days, prof):
     return "\n".join(o)
 
 # ---------- cartes de projets (même style terminal, aucun service externe) ----------
-PROJECTS = ["syoweb", "Chatbot-ENSA", "yallah-nla3bo", "lingualearn", "Hayat", "portfolio"]
+PROJECTS = ["syoweb", "Chatbot-ENSA", "lingualearn", "boutique"]
 LANG_COLORS = {"JavaScript": "#f1e05a", "TypeScript": "#3178c6", "Python": "#3572a5", "Java": "#b07219",
                "PHP": "#4f5d95", "HTML": "#e34c26", "CSS": "#663399", "Kotlin": "#a97bff", "Dart": "#00b4ab"}
 
