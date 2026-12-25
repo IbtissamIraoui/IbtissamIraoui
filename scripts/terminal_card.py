@@ -4,6 +4,7 @@ Sections : ./contributions.sh (calendrier des contributions), whoami (présentat
 + statistiques + activité hebdomadaire), ./links.sh (liens). Données publiques uniquement.
 Bibliothèque standard Python seulement. Lancé chaque jour par .github/workflows/terminal.yml.
 """
+import base64
 import datetime as dt
 import html
 import json
@@ -83,19 +84,7 @@ GREEN, BLUE, ORANGE = "#3fb950", "#58a6ff", "#ff7a45"
 LEVELS = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"]
 MOIS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
 
-ASTRONAUT = [                       # dessin original (astronaute de Hayat)
-    "        _..._",
-    "      .'     '.",
-    "     /  .---.  \\",
-    "    |  /     \\  |",
-    "    |  \\_____/  |",
-    "     \\   ___   /",
-    "   .--'.___.'--.",
-    "  /  /|  H  |\\  \\",
-    " /__/ |_____| \\__\\",
-    "    |  |   |  |",
-    "    |__|   |__|",
-]
+AVATAR = os.path.join(os.path.dirname(__file__), "..", "assets", "avatar.png")   # avatar dessiné, fond transparent
 
 def t(x, y, s, fill=TEXT, size=14, weight=400, anchor="start", cls=""):
     c = f' class="{cls}"' if cls else ""
@@ -155,9 +144,17 @@ def render(days, prof):
     y0 = 262
     o.append('<g class="s s2">')
     o.append(prompt(32, y0, "whoami"))
-    for i, line in enumerate(ASTRONAUT):
-        o.append(t(48, y0 + 34 + i * 17, line, ORANGE, 14, 700))
-    o.append(t(48, y0 + 34 + len(ASTRONAUT) * 17 + 8, "Hayat · حياة", DIM, 12))
+    with open(AVATAR, "rb") as f:
+        avatar = base64.b64encode(f.read()).decode()
+    cx, cy, rad = 152, y0 + 122, 98
+    o.append(f'<defs><linearGradient id="fond" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb37a"/>'
+             f'<stop offset="1" stop-color="{ORANGE}"/></linearGradient>'
+             f'<clipPath id="rond"><circle cx="{cx}" cy="{cy}" r="{rad}"/></clipPath></defs>'
+             f'<circle cx="{cx}" cy="{cy}" r="{rad}" fill="url(#fond)"/>'
+             f'<g clip-path="url(#rond)"><image x="{cx - 66}" y="{cy - 88}" width="132" height="213" '
+             f'preserveAspectRatio="xMidYMin meet" href="data:image/png;base64,{avatar}"/></g>'
+             f'<circle cx="{cx}" cy="{cy}" r="{rad + 5}" fill="none" stroke="{ORANGE}" stroke-width="2"/>')
+    o.append(t(cx, cy + rad + 28, "Ibtissam Iraoui", TEXT, 14, 700, anchor="middle"))
     info = [("", "ibtissam@github", GREEN), ("", "─" * 22, LINE),
             ("Rôle", "Full Stack · IA · Automatisation", TEXT), ("École", "ENSA El Jadida (ISIC)", TEXT),
             ("PFE", "6 mois, dès février 2027", GREEN),
