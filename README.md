@@ -1,78 +1,46 @@
-<p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Terminal : contributions, présentation et statistiques d'Ibtissam Iraoui"/>
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/banniere-mobile.svg"/>
+  <img src="./assets/banniere.svg" width="100%" alt="Ibtissam Iraoui, future ingénieure à l'ENSA El Jadida : full stack, IA et automatisation. Stage PFE de 6 mois à partir de février 2027."/>
+</picture>
 
-<h3 align="center">Je recherche un stage PFE de 6 mois à partir de février 2027</h3>
-<p align="center">Développement full stack · Data et IA · DevOps · Systèmes d'information</p>
-
-<p align="center">
-  <a href="https://ibtissam-iraoui.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF7A45?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://ibtissam-iraoui.netlify.app/cv.pdf"><img src="https://img.shields.io/badge/CV_(PDF)-1B2A5C?style=for-the-badge&logo=readdotcv&logoColor=white" alt="CV en PDF"/></a>
-  <a href="https://www.linkedin.com/in/ibtissam-ira"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
-  <a href="mailto:iraouiibtissam05@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-</p>
-
----
-
-## <img src="https://api.iconify.design/lucide/user-round.svg?color=%23ff7a45" width="24" align="top" alt=""/> À propos
-
-Future ingénieure en **Ingénierie des Systèmes d'Information et de Communication** (ISIC) à l'ENSA El Jadida, diplôme en 2027.
-Je conçois des applications complètes, du back-end (Spring Boot, FastAPI) au front-end (Angular, React), et j'y intègre
-l'IA générative (agents, RAG, LLM local), l'automatisation et la sécurité.
-
----
-
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23ff7a45" width="24" align="top" alt=""/> Projets phares
-
-<table>
-  <tr>
-    <td width="45%"><a href="https://github.com/IbtissamIraoui/vericlaim-ai-deepvision"><img src="https://raw.githubusercontent.com/IbtissamIraoui/vericlaim-ai-deepvision/HEAD/docs/screenshots/vue-ensemble.jpg" alt="Vue d'ensemble de VeriClaim AI" width="100%"/></a></td>
-    <td width="55%">
-      <h3>VeriClaim AI</h3>
-      <b>Sinistres auto instruits par des agents IA</b> (vision, OCR, audio). Chaque décision cite ses preuves jusqu'à leur source, avec revue humaine. 165 tests backend et 60 tests de bout en bout.<br/><br/>
-      <i>Hackathon AXA HackShield 2026 · données synthétiques</i><br/><br/>
-      <code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>OpenCV</code> <code>MongoDB</code> <code>Next.js</code><br/><br/>
-      <a href="https://github.com/IbtissamIraoui/vericlaim-ai-deepvision"><b>Voir le code</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="45%"><a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent"><img src="https://raw.githubusercontent.com/IbtissamIraoui/feu-rouge-inteligent/HEAD/docs/captures/interface.jpg" alt="Interface du carrefour intelligent" width="100%"/></a></td>
-    <td width="55%">
-      <h3>Carrefour intelligent</h3>
-      <b>Feux d'un vrai carrefour d'El Jadida pilotés par un ESP32 et un agent DQN.</b> En simulation SUMO, l'attente moyenne baisse de 10 % par rapport au cycle fixe. Supervision Node-RED et alertes WhatsApp.<br/><br/>
-      <i>Projet IoT réalisé en équipe de 4</i><br/><br/>
-      <code>ESP32</code> <code>Python</code> <code>SUMO</code> <code>DQN</code> <code>MQTT</code> <code>n8n</code><br/><br/>
-      <a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent"><b>Voir le code</b></a> · <a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent/blob/master/demo/demo_carrefour_intelligent.mp4"><b>Vidéo de démo</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="45%"><a href="https://ibtissamiraoui.github.io/Hayat/"><img src="https://raw.githubusercontent.com/IbtissamIraoui/Hayat/main/docs/preview.png" alt="Aperçu de Hayat" width="100%"/></a></td>
-    <td width="55%">
-      <h3>Hayat (حياة)</h3>
-      <b>Tableau de bord de santé pour astronautes en mission lointaine.</b> Corps 3D, cinq systèmes suivis et guidage pendant le délai de réponse de la Terre (plus de 20 minutes depuis Mars).<br/><br/>
-      <i>Projet pédagogique · données fictives</i><br/><br/>
-      <code>JavaScript</code> <code>Three.js</code> <code>WebGL</code><br/><br/>
-      <a href="https://ibtissamiraoui.github.io/Hayat/"><b>Démo en ligne</b></a> · <a href="https://ibtissamiraoui.github.io/Hayat/#demo=1&fresh=1"><b>Visite guidée</b></a> · <a href="https://github.com/IbtissamIraoui/Hayat"><b>Code</b></a>
-    </td>
-  </tr>
-</table>
-
-### Autres projets
+<br/>
 
 <p align="center">
-  <a href="https://github.com/IbtissamIraoui/syoweb"><img src="./assets/repo-syoweb.svg" width="49%" alt="SYO ERP : gestion d'entreprise avec Spring Boot et Angular"/></a>
-  <a href="https://github.com/IbtissamIraoui/Chatbot-ENSA"><img src="./assets/repo-Chatbot-ENSA.svg" width="49%" alt="Chatbot ENSA : assistant RAG pour les étudiants"/></a>
-  <a href="https://github.com/IbtissamIraoui/lingualearn"><img src="./assets/repo-lingualearn.svg" width="49%" alt="LinguaLearn : application Android d'apprentissage des langues"/></a>
-  <a href="https://github.com/IbtissamIraoui/boutique"><img src="./assets/repo-boutique.svg" width="49%" alt="Maison Atlas : boutique en ligne, projet d'équipe"/></a>
+  <a href="https://ibtissam-iraoui.netlify.app"><img src="./assets/bouton-portfolio.svg" height="44" alt="Portfolio"/></a>&nbsp;
+  <a href="https://ibtissam-iraoui.netlify.app/cv.pdf"><img src="./assets/bouton-cv.svg" height="44" alt="CV en PDF"/></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ibtissam-ira"><img src="./assets/bouton-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
+  <a href="mailto:iraouiibtissam05@gmail.com"><img src="./assets/bouton-email.svg" height="44" alt="E-mail"/></a>
 </p>
 
-<p align="center"><i>SYO ERP : réalisé en stage chez SYOWEB · Maison Atlas (boutique) : projet d'équipe</i></p>
+Je cherche un **stage PFE de 6 mois à partir de février 2027**, en développement, data et IA, DevOps ou systèmes d'information.
+Je construis des applications complètes, du back-end (Spring Boot, FastAPI) au front-end (Angular, React), et j'y intègre
+des agents IA, de l'automatisation et de la sécurité.
 
-<p align="center"><a href="https://ibtissam-iraoui.netlify.app"><b>Tous mes projets sur mon portfolio</b></a></p>
+## Trois projets à découvrir
 
----
+<a href="https://github.com/IbtissamIraoui/vericlaim-ai-deepvision"><img src="./assets/projet-vericlaim.svg" width="100%" alt="VeriClaim AI : une photo, un devis et un message vocal sont reliés à une décision, puis validés par une revue humaine"/></a>
 
-## <img src="https://api.iconify.design/lucide/briefcase-business.svg?color=%23ff7a45" width="24" align="top" alt=""/> Expériences
+Python, FastAPI, LangGraph, OpenCV, MongoDB et Next.js. 165 tests backend et 60 tests de bout en bout, sur données synthétiques.
+**[Voir le code](https://github.com/IbtissamIraoui/vericlaim-ai-deepvision)**
+
+<a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent/blob/master/demo/demo_carrefour_intelligent.mp4"><img src="./assets/projet-carrefour.svg" width="100%" alt="Carrefour intelligent : les voitures attendent au rouge puis repartent au vert"/></a>
+
+ESP32, Python, SUMO, DQN, MQTT, Node-RED et n8n. Projet IoT réalisé en équipe de 4.
+**[Regarder la démo](https://github.com/IbtissamIraoui/feu-rouge-inteligent/blob/master/demo/demo_carrefour_intelligent.mp4)** ou **[voir le code](https://github.com/IbtissamIraoui/feu-rouge-inteligent)**
+
+<a href="https://ibtissamiraoui.github.io/Hayat/"><img src="./assets/projet-hayat.svg" width="100%" alt="Hayat : un signal voyage entre la Terre et Mars pendant qu'un tracé cardiaque défile"/></a>
+
+JavaScript, Three.js et WebGL. Projet pédagogique, sur données fictives.
+**[Essayer Hayat en ligne](https://ibtissamiraoui.github.io/Hayat/)**, **[suivre la visite guidée](https://ibtissamiraoui.github.io/Hayat/#demo=1&fresh=1)** ou **[voir le code](https://github.com/IbtissamIraoui/Hayat)**
+
+### Et aussi
+
+- **[SYO ERP](https://github.com/IbtissamIraoui/syoweb)** : gestion d'entreprise réalisée en stage, avec pointage par reconnaissance faciale (Spring Boot, Angular, Docker).
+- **[Chatbot ENSA](https://github.com/IbtissamIraoui/Chatbot-ENSA)** : assistant des étudiants qui répond à partir des PDF de l'école (RAG, LangChain, Ollama).
+- **[LinguaLearn](https://github.com/IbtissamIraoui/lingualearn)** : application Android pour apprendre les langues avec un professeur IA.
+- **[Maison Atlas](https://github.com/IbtissamIraoui/boutique)** : boutique de vêtements avec cabine d'essayage 3D, projet d'équipe (Next.js, Prisma).
+
+## Expériences
 
 | Stage | Période | Réalisation |
 |:--|:--|:--|
@@ -81,9 +49,7 @@ l'IA générative (agents, RAG, LLM local), l'automatisation et la sécurité.
 | **Alliance Darna**, Casablanca | Avr. – juin 2024 | Application de gestion de parc automobile, recueil des exigences et spécifications |
 | **Cosumar**, Sidi Bennour | Juil. 2023 | Configuration des pare-feu FortiGate |
 
----
-
-## <img src="https://api.iconify.design/lucide/layers.svg?color=%23ff7a45" width="24" align="top" alt=""/> Compétences
+## Compétences
 
 | Domaine | Technologies |
 |:--|:--|
@@ -99,16 +65,14 @@ l'IA générative (agents, RAG, LLM local), l'automatisation et la sécurité.
 
 **Langues** : arabe (maternelle) · français (courant) · anglais (professionnel)
 
----
+## Mon année de code
 
-## <img src="https://api.iconify.design/lucide/building-2.svg?color=%23ff7a45" width="24" align="top" alt=""/> Mon année en 3D
+<img src="./assets/skyline.svg" width="100%" alt="Contributions des 12 derniers mois en ville 3D : chaque jour devient une tour aussi haute que son nombre de contributions"/>
 
-<p align="center">
-  <img src="./assets/skyline.svg" width="100%" alt="Contributions des 12 derniers mois en ville 3D : chaque jour devient une tour aussi haute que son nombre de contributions"/>
-</p>
+<details>
+<summary><b>Ouvrir le terminal</b></summary>
+<br/>
+<img src="./assets/terminal.svg" width="100%" alt="Carte terminal : calendrier des contributions, présentation et statistiques"/>
+</details>
 
----
-
-<p align="center">
-  Un sujet de PFE à proposer ? <a href="mailto:iraouiibtissam05@gmail.com"><b>Écrivez-moi</b></a> ou <a href="https://www.linkedin.com/in/ibtissam-ira"><b>contactez-moi sur LinkedIn</b></a>.
-</p>
+<p align="center"><b>Vous avez un sujet de PFE ? <a href="mailto:iraouiibtissam05@gmail.com">Écrivez-moi</a>.</b></p>

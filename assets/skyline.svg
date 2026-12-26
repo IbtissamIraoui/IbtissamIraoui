@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="492" viewBox="0 0 980 492" role="img" aria-label="Contributions en 3D : 282 contributions sur les 12 derniers mois">
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="492" viewBox="0 0 980 492" role="img" aria-label="Contributions en 3D : 293 contributions sur les 12 derniers mois">
 <style>.f{transform-box:fill-box;transform-origin:50% 100%;animation:rise 11s cubic-bezier(.33,0,.2,1) infinite both}.t{animation:lift 11s cubic-bezier(.33,0,.2,1) infinite both}.pill{animation:pill 11s ease-in-out infinite both}@keyframes rise{0%,12%{transform:scaleY(0)}36%,78%{transform:scaleY(1)}92%,100%{transform:scaleY(0)}}@keyframes lift{0%,12%{transform:translateY(var(--h))}36%,78%{transform:translateY(0)}92%,100%{transform:translateY(var(--h))}}@keyframes pill{0%,10%{transform:translateX(0)}14%,78%{transform:translateX(var(--dx))}82%,100%{transform:translateX(0)}}@media (prefers-reduced-motion:reduce){.f,.t,.pill{animation:none}}</style>
 <defs><filter id="sh" x="-5%" y="-5%" width="110%" height="120%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".16"/></filter></defs>
 <rect x="10" y="6" width="960" height="464" rx="28" fill="#fff" stroke="#000" stroke-opacity=".06" filter="url(#sh)"/>
 <text x="38.0" y="50.0" fill="#1d1d1f" font-size="22" font-weight="600" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',system-ui,sans-serif">Contributions</text>
-<text x="38" y="72" font-size="13" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',system-ui,sans-serif"><tspan font-weight="700" fill="#1d1d1f">282</tspan> contributions sur les 12 derniers mois</text>
+<text x="38" y="72" font-size="13" fill="#6e6e73" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,'Helvetica Neue',system-ui,sans-serif"><tspan font-weight="700" fill="#1d1d1f">293</tspan> contributions sur les 12 derniers mois</text>
 <rect x="746" y="32" width="198" height="34" rx="17" fill="#f2f2f4"/>
 <rect class="pill" style="--dx:92px" x="749" y="35" width="92" height="28" rx="14" fill="#fff" stroke="#000" stroke-opacity=".08"/>
 <path transform="translate(766.0 43.0) scale(0.0508)" d="M120 56v48a16 16 0 0 1-16 16H56a16 16 0 0 1-16-16V56a16 16 0 0 1 16-16h48a16 16 0 0 1 16 16m80-16h-48a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16V56a16 16 0 0 0-16-16m-96 96H56a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16v-48a16 16 0 0 0-16-16m96 0h-48a16 16 0 0 0-16 16v48a16 16 0 0 0 16 16h48a16 16 0 0 0 16-16v-48a16 16 0 0 0-16-16" fill="#6e6e73"/>
@@ -93,9 +93,9 @@
 <polygon class="t" style="--h:0.8px;animation-delay:1.120s" points="716.8,215.4 729.9,213.4 733.2,221.5 720.1,223.5" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.232s" points="786.3,215.4 799.4,213.4 802.7,221.5 789.6,223.5" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.344s" points="855.9,215.5 869.0,213.5 872.2,221.5 859.2,223.5" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
-<g transform="matrix(-3.26 -8.06 0 1 928.7 224.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-27.4" width="1" height="27.4" fill="#147336"/></g>
-<g transform="matrix(13.09 -2.01 0 1 928.7 224.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-27.4" width="1" height="27.4" fill="#0e4f25"/></g>
-<polygon class="t" style="--h:27.4px;animation-delay:1.456s" points="925.4,188.9 938.5,186.9 941.8,194.9 928.7,197.0" fill="#298a4c" stroke="#298a4c" stroke-width="1.2" stroke-linejoin="round"/>
+<g transform="matrix(-3.26 -8.06 0 1 928.7 224.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-36.5" width="1" height="36.5" fill="#147336"/></g>
+<g transform="matrix(13.09 -2.01 0 1 928.7 224.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-36.5" width="1" height="36.5" fill="#0e4f25"/></g>
+<polygon class="t" style="--h:36.5px;animation-delay:1.456s" points="925.4,179.8 938.5,177.8 941.8,185.8 928.7,187.8" fill="#298a4c" stroke="#298a4c" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.980s" points="630.9,217.9 644.0,215.9 647.2,224.0 634.1,226.0" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.092s" points="700.4,217.9 713.5,215.9 716.8,224.0 703.7,226.0" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.204s" points="770.0,218.0 783.1,215.9 786.3,224.0 773.2,226.0" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
@@ -126,9 +126,9 @@
 <polygon class="t" style="--h:0.8px;animation-delay:1.120s" points="720.9,225.5 734.0,223.5 737.2,231.5 724.1,233.6" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.232s" points="790.4,225.5 803.5,223.5 806.8,231.6 793.7,233.6" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.344s" points="860.0,225.5 873.1,223.5 876.3,231.6 863.2,233.6" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
-<g transform="matrix(-3.26 -8.06 0 1 932.8 234.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-5.3" width="1" height="5.3" fill="#a5cdb0"/></g>
-<g transform="matrix(13.09 -2.01 0 1 932.8 234.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-5.3" width="1" height="5.3" fill="#718d7a"/></g>
-<polygon class="t" style="--h:5.3px;animation-delay:1.456s" points="929.5,221.1 942.6,219.1 945.9,227.1 932.8,229.1" fill="#bde6c9" stroke="#bde6c9" stroke-width="1.2" stroke-linejoin="round"/>
+<g transform="matrix(-3.26 -8.06 0 1 932.8 234.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-10.5" width="1" height="10.5" fill="#2aa151"/></g>
+<g transform="matrix(13.09 -2.01 0 1 932.8 234.4)"><rect class="f" style="animation-delay:1.456s" x="0" y="-10.5" width="1" height="10.5" fill="#1d6f38"/></g>
+<polygon class="t" style="--h:10.5px;animation-delay:1.456s" points="929.5,215.9 942.6,213.9 945.9,221.9 932.8,223.9" fill="#40b967" stroke="#40b967" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.868s" points="565.4,228.0 578.5,225.9 581.8,234.0 568.7,236.0" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.980s" points="635.0,228.0 648.1,226.0 651.3,234.0 638.2,236.0" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.092s" points="704.5,228.0 717.6,226.0 720.9,234.1 707.8,236.1" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
@@ -161,6 +161,7 @@
 <g transform="matrix(13.09 -2.01 0 1 797.8 244.5)"><rect class="f" style="animation-delay:1.232s" x="0" y="-6.6" width="1" height="6.6" fill="#718d7a"/></g>
 <polygon class="t" style="--h:6.6px;animation-delay:1.232s" points="794.5,229.8 807.6,227.8 810.9,235.9 797.8,237.9" fill="#bde6c9" stroke="#bde6c9" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:1.344s" points="864.0,235.6 877.1,233.6 880.4,241.7 867.3,243.7" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon class="t" style="--h:0.8px;animation-delay:1.456s" points="933.6,235.7 946.7,233.6 950.0,241.7 936.9,243.7" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.756s" points="499.9,238.0 513.0,236.0 516.3,244.1 503.2,246.1" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <g transform="matrix(-3.26 -8.06 0 1 572.8 246.9)"><rect class="f" style="animation-delay:0.868s" x="0" y="-5.3" width="1" height="5.3" fill="#a5cdb0"/></g>
 <g transform="matrix(13.09 -2.01 0 1 572.8 246.9)"><rect class="f" style="animation-delay:0.868s" x="0" y="-5.3" width="1" height="5.3" fill="#718d7a"/></g>
@@ -321,9 +322,9 @@
 <polygon class="t" style="--h:0.8px;animation-delay:0.644s" points="446.7,278.3 459.8,276.3 463.1,284.3 450.0,286.3" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.756s" points="516.3,278.3 529.4,276.3 532.6,284.4 519.5,286.4" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.868s" points="585.8,278.3 598.9,276.3 602.2,284.4 589.1,286.4" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
-<g transform="matrix(-3.26 -8.06 0 1 658.6 287.2)"><rect class="f" style="animation-delay:0.980s" x="0" y="-10.5" width="1" height="10.5" fill="#147336"/></g>
-<g transform="matrix(13.09 -2.01 0 1 658.6 287.2)"><rect class="f" style="animation-delay:0.980s" x="0" y="-10.5" width="1" height="10.5" fill="#0e4f25"/></g>
-<polygon class="t" style="--h:10.5px;animation-delay:0.980s" points="655.4,268.7 668.5,266.7 671.7,274.7 658.6,276.7" fill="#298a4c" stroke="#298a4c" stroke-width="1.2" stroke-linejoin="round"/>
+<g transform="matrix(-3.26 -8.06 0 1 658.6 287.2)"><rect class="f" style="animation-delay:0.980s" x="0" y="-10.5" width="1" height="10.5" fill="#2aa151"/></g>
+<g transform="matrix(13.09 -2.01 0 1 658.6 287.2)"><rect class="f" style="animation-delay:0.980s" x="0" y="-10.5" width="1" height="10.5" fill="#1d6f38"/></g>
+<polygon class="t" style="--h:10.5px;animation-delay:0.980s" points="655.4,268.7 668.5,266.7 671.7,274.7 658.6,276.7" fill="#40b967" stroke="#40b967" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.280s" points="221.7,280.7 234.8,278.7 238.1,286.8 225.0,288.8" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.392s" points="291.3,280.7 304.4,278.7 307.6,286.8 294.5,288.8" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
 <polygon class="t" style="--h:0.8px;animation-delay:0.504s" points="360.8,280.8 373.9,278.8 377.2,286.8 364.1,288.8" fill="#ebedf0" stroke="#ebedf0" stroke-width="1.2" stroke-linejoin="round"/>
