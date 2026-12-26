@@ -3,9 +3,8 @@
   <img src="./assets/banniere.svg" width="100%" alt="Ibtissam Iraoui, future ingénieure à l'ENSA El Jadida : full stack, IA et automatisation. Stage PFE de 6 mois à partir de février 2027."/>
 </picture>
 
-<br/>
-
 <p align="center">
+  <br/>
   <a href="https://ibtissam-iraoui.netlify.app"><img src="./assets/bouton-portfolio.svg" height="44" alt="Portfolio"/></a>&nbsp;
   <a href="https://ibtissam-iraoui.netlify.app/cv.pdf"><img src="./assets/bouton-cv.svg" height="44" alt="CV en PDF"/></a>&nbsp;
   <a href="https://www.linkedin.com/in/ibtissam-ira"><img src="./assets/bouton-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
@@ -20,17 +19,17 @@ des agents IA, de l'automatisation et de la sécurité.
 
 <a href="https://github.com/IbtissamIraoui/vericlaim-ai-deepvision"><img src="./assets/projet-vericlaim.svg" width="100%" alt="VeriClaim AI : une photo, un devis et un message vocal sont reliés à une décision, puis validés par une revue humaine"/></a>
 
-Python, FastAPI, LangGraph, OpenCV, MongoDB et Next.js. 165 tests backend et 60 tests de bout en bout, sur données synthétiques.
+Python, FastAPI, LangGraph, OpenCV, MongoDB et Next.js. 165 tests backend et 60 tests de bout en bout, sur données synthétiques.<br/>
 **[Voir le code](https://github.com/IbtissamIraoui/vericlaim-ai-deepvision)**
 
 <a href="https://github.com/IbtissamIraoui/feu-rouge-inteligent/blob/master/demo/demo_carrefour_intelligent.mp4"><img src="./assets/projet-carrefour.svg" width="100%" alt="Carrefour intelligent : les voitures attendent au rouge puis repartent au vert"/></a>
 
-ESP32, Python, SUMO, DQN, MQTT, Node-RED et n8n. Projet IoT réalisé en équipe de 4.
+ESP32, Python, SUMO, DQN, MQTT, Node-RED et n8n. Projet IoT réalisé en équipe de 4.<br/>
 **[Regarder la démo](https://github.com/IbtissamIraoui/feu-rouge-inteligent/blob/master/demo/demo_carrefour_intelligent.mp4)** ou **[voir le code](https://github.com/IbtissamIraoui/feu-rouge-inteligent)**
 
 <a href="https://ibtissamiraoui.github.io/Hayat/"><img src="./assets/projet-hayat.svg" width="100%" alt="Hayat : un signal voyage entre la Terre et Mars pendant qu'un tracé cardiaque défile"/></a>
 
-JavaScript, Three.js et WebGL. Projet pédagogique, sur données fictives.
+JavaScript, Three.js et WebGL. Projet pédagogique, sur données fictives.<br/>
 **[Essayer Hayat en ligne](https://ibtissamiraoui.github.io/Hayat/)**, **[suivre la visite guidée](https://ibtissamiraoui.github.io/Hayat/#demo=1&fresh=1)** ou **[voir le code](https://github.com/IbtissamIraoui/Hayat)**
 
 ### Et aussi
