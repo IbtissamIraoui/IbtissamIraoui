@@ -15,7 +15,7 @@ Je cherche un **stage PFE de 6 mois à partir de février 2027**, en développem
 Je construis des applications complètes, du back-end (Spring Boot, FastAPI) au front-end (Angular, React), et j'y intègre
 des agents IA, de l'automatisation et de la sécurité.
 
-## Trois projets à découvrir
+## Quatre projets à découvrir
 
 <a href="https://github.com/IbtissamIraoui/vericlaim-ai-deepvision"><img src="./assets/projet-vericlaim.svg" width="100%" alt="VeriClaim AI : une photo, un devis et un message vocal sont reliés à une décision, puis validés par une revue humaine"/></a>
 
@@ -26,6 +26,11 @@ Python, FastAPI, LangGraph, OpenCV, MongoDB et Next.js. 165 tests backend et 60 
 
 ESP32, Python, SUMO, DQN, MQTT, Node-RED et n8n. Projet IoT réalisé en équipe de 4.<br/>
 **[Regarder la démo](https://github.com/IbtissamIraoui/feu-rouge-inteligent/blob/master/demo/demo_carrefour_intelligent.mp4)** ou **[voir le code](https://github.com/IbtissamIraoui/feu-rouge-inteligent)**
+
+<a href="https://github.com/IbtissamIraoui/alya-skin-odoo#aper%C3%A7u"><img src="./assets/projet-alya.svg" width="100%" alt="Alya Skin : visite d'un magasin de soins en 3D, entre les rayons"/></a>
+
+Odoo 19, Python, PostgreSQL, Three.js et Gemini. Projet ERP d'équipe, sur données fictives.<br/>
+**[Voir les captures](https://github.com/IbtissamIraoui/alya-skin-odoo#aper%C3%A7u)** ou **[voir le code](https://github.com/IbtissamIraoui/alya-skin-odoo)**
 
 <a href="https://ibtissamiraoui.github.io/Hayat/"><img src="./assets/projet-hayat.svg" width="100%" alt="Hayat : un signal voyage entre la Terre et Mars pendant qu'un tracé cardiaque défile"/></a>
 

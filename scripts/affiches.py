@@ -135,7 +135,7 @@ def affiche(name, titre, lignes, note, fond, encre, css, scene, label):
          t(52, 122, titre, 62, encre, True, extra='letter-spacing="-1.5"')]
     o += [t(54, 186 + i * 40, s, 30, encre) for i, s in enumerate(lignes)]
     o.append(t(54, AH - 48, note, 26, encre, True))
-    svg(name, AW, AH, label, css, "".join(o), fond, titre + "".join(lignes) + note + "Décision Photo Devis Message vocal Revue humaine Terre Mars")
+    svg(name, AW, AH, label, css, "".join(o), fond, titre + "".join(lignes) + note + "Décision Photo Devis Message vocal Revue humaine Terre Mars Nettoyants Sérums Crèmes Analyse IA")
 
 
 def carrefour():
@@ -233,6 +233,42 @@ def hayat():
             "Hayat : un signal voyage lentement entre la Terre et Mars pendant qu'un tracé cardiaque défile.")
 
 
+def alya():
+    """On avance dans l'allée du magasin 3D : chaque objet grandit en 1/z depuis le point de fuite."""
+    T, cx, cy, loin, pres, prune = 14, 905, 178, 6, .55, "#6B4560"
+    o = [f'<rect x="{SX}" width="600" height="{AH}" fill="#EFD9D3"/>',
+         f'<path d="M{cx} {cy}L{cx - 960} {cy - 570}H{cx + 960}z" fill="#FBF1EE"/>',
+         f'<path d="M{cx} {cy}L{cx - 960} {cy + 690}H{cx + 960}z" fill="#F5E3DE"/>',
+         f'<path d="M{cx} {cy}L{cx - 270} {cy + 690}H{cx + 270}z" fill="#EDC9CB"/>']
+    for y in (-40, 60, 160):                           # étagères
+        for c in (-1, 1):
+            o.append(f'<path d="M{cx} {cy}L{cx + c * 900} {cy + y * 3}V{cy + y * 3 + 36}z" fill="#C9AFAE"/>')
+    o.append(f'<rect x="{cx - 54}" y="{cy - 32}" width="108" height="71" fill="#FBF1EE"/><rect x="{cx - 24}" y="{cy + 16}" width="48" height="23" fill="#4A1942"/>')
+    pts = []
+    for i in range(41):
+        z = loin + (pres - loin) * i / 40
+        pts.append((T * i / 40, f"transform:scale({1 / z:.3f});opacity:{min(1, i / 3):.2f}"))
+    css = frames("av", T, pts) + f".av{{animation:av {T}s linear var(--d) infinite}}"
+    teintes = ["#2E8C8A", "#E8A33D", "#8573AE", "#C4617A", "#F6EFE3", "#5B8E6B"]
+    for i in range(9):
+        b = ""
+        for j, y in enumerate((-40, 60, 160)):
+            for c in (-1, 1):
+                k = teintes[(i * 2 + j + (c > 0)) % 6]
+                x = c * 292
+                b += (f'<rect x="{x - 17}" y="{y - 52}" width="34" height="52" rx="7" fill="{k}"/><rect x="{x - 8}" y="{y - 66}" width="16" height="16" rx="3" fill="#3A2433"/>'
+                      f'<rect x="{x - 11}" y="{y - 34}" width="22" height="18" fill="#FFF8F5"/>')
+        o.append(f'<g transform="translate({cx} {cy})"><g class="av" style="--d:{-T * i / 9:.2f}s">{b}</g></g>')
+    for i, (nom, k) in enumerate((("Nettoyants", prune), ("Sérums", "#A8607A"), ("Crèmes", "#7B689F"), ("Analyse IA", prune))):
+        o.append(f'<g transform="translate({cx} {cy})"><g class="av" style="--d:{-T * (3.5 - i) / 4:.2f}s"><path d="M-90 -240v70M90 -240v70" stroke="#A08A92" stroke-width="3"/>'
+                 f'<rect x="-128" y="-172" width="256" height="62" rx="4" fill="{k}"/>' + t(0, -130, nom, 38, "#FFF8F5", True, "middle") + "</g></g>")
+    css += "@keyframes pas{50%{transform:translateY(5px)}}.pas{animation:pas 1.4s ease-in-out infinite}"
+    o.append('<g class="pas" fill="none" stroke="#5E565E" stroke-width="6" stroke-linejoin="round"><path d="M812 420L838 324H972L998 420M825 372H985"/>'
+             '<path d="M865 324L850 420M892 324L886 420M918 324L924 420M945 324L960 420" stroke-width="3"/><path d="M786 412H1024" stroke="#4A1942" stroke-width="22" stroke-linecap="round"/></g>')
+    affiche("projet-alya.svg", "Alya Skin", ["Un magasin Odoo à visiter en 3D,", "avec une analyse de peau par IA", "et un stock géré en temps réel."], "5 modules Odoo sur mesure", "#4A1942", CREME, css, "".join(o),
+            "Alya Skin : on avance avec un chariot dans l'allée d'un magasin de soins en 3D, entre les rayons Nettoyants, Sérums et Crèmes.")
+
+
 def boutons():
     for nom, texte, fond, enc in (("portfolio", "Portfolio", SAFRAN, ENCRE), ("cv", "CV en PDF", ROSE, "#3B1019"), ("linkedin", "LinkedIn", VERT, CREME), ("email", "E-mail", NUIT, CREME)):
         svg(f"bouton-{nom}.svg", 190, 54, texte, "", t(95, 35, texte, 23, enc, True, "middle"), fond, texte)
@@ -252,4 +288,5 @@ if __name__ == "__main__":
     carrefour()
     vericlaim()
     hayat()
+    alya()
     boutons()
